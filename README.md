@@ -1,5 +1,7 @@
 # eastlune-ephemeris-mcp
 
+[![eastlune-ephemeris-mcp MCP server](https://glama.ai/mcp/servers/obahertle-byte/eastlune-ephemeris-mcp/badges/score.svg)](https://glama.ai/mcp/servers/obahertle-byte/eastlune-ephemeris-mcp)
+
 Zero-dependency **Model Context Protocol (MCP)** server for astronomical **True Solar Time** (longitude + Spencer 1971 Equation of Time), **2027 Solar Terms (Jieqi)**, and **BaZi / Tenchusatsu / Gongmang Void Branches**.
 
 Built for AI coding assistants and agents (Claude Desktop, Cursor, Antigravity, Windsurf) that need accurate astronomical time offsets instead of civil clock time.
@@ -47,3 +49,7 @@ Powered by the full astronomical ephemeris engine at **[Eastlune](https://eastlu
 ## License
 
 MIT
+
+## Try Online on Glama
+
+Browse the server's tools, check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector) via the [Glama MCP server listing](https://glama.ai/mcp/servers/obahertle-byte/eastlune-ephemeris-mcp).
