@@ -1,0 +1,34 @@
+{
+  "name": "eastlune-ephemeris-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for astronomical True Solar Time, Spencer Equation of Time, 2027 Solar Terms (Jieqi), and BaZi / Tenchusatsu Void Branches.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "bin": {
+    "eastlune-ephemeris-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "true-solar-time",
+    "equation-of-time",
+    "astronomy",
+    "solar-terms",
+    "tenchusatsu",
+    "bazi",
+    "astrology"
+  ],
+  "homepage": "https://eastlune.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/obahertle-byte/eastlune-ephemeris-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
